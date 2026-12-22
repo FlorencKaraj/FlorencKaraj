@@ -4,7 +4,7 @@ Berlin-based junior data analyst with a recognised degree in **Wirtschaftsinform
 
 **Languages:** Albanian (native) · German B2 · English B2 · Italian (professional customer communication)
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/florenc-karaj-01ab913b9) · karajflorenc@icloud.com
+**Contact:** [LinkedIn](https://www.linkedin.com/in/florenc-karaj) · karajflorenc@icloud.com
 
 ## Selected projects
 
